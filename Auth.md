@@ -1,11 +1,12 @@
 # Sign up
 - endpoint: `/api/auth/signup`
 - method: `POST`
-## note
-- password must contain as follows
-  - d 
 
-## request body sample
+**note**
+- password must contain ` at least one uppercase, number, special charactar
+`
+  
+**request body sample**
 ```json
 {   
     "email": "test3@gmail.com",
@@ -15,7 +16,7 @@
 }
 ```
 
-## response body sample
+**response body sample**
 ```json
 
 {
