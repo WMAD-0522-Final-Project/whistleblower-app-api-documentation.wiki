@@ -1,5 +1,5 @@
 # Get claim list
-- endpint: `api/claim/list?status=`
+- endpoint: `api/claim/list?status=`
 - method: `GET`
 
 **note**
@@ -9,41 +9,89 @@
   - done
   - archived
 
+**response body sample**
+```json
+
+
+```
+
 # Get claim detail
-- endpint: `api/claim/:claimId/detail`
+- endpoint: `api/claim/:claimId/detail`
 - method: `GET`
 
 # Create claim
-- endpint: `api/claim/create`
+- endpoint: `api/claim/create`
 - method: `POST`
 
+**request body sample**
+```js
+{
+    "title": "test claim1", // required
+    "body": "body1", //required
+    "labels": [],
+    "categories": []
+
+}
+```
+
+**response body sample**
+```json
+{
+    "message": "New claim created successfully!",
+    "claim": {
+        "inChargeAdminIds": [],
+        "title": "test claim1",
+        "body": "body1",
+        "status": "unHandled",
+        "categories": [],
+        "hasNewComment": false,
+        "labels": [],
+        "_id": "6418de2add65bb4f36042505",
+        "createdAt": 1679351338004,
+        "updatedAt": 1679351338008,
+        "__v": 0
+    }
+}
+```
+
+
 # Change claim status
-- endpint: `api/claim/:claimId/changeStatus`
+- endpoint: `api/claim/:claimId/changeStatus`
 - method: `PUT`
 
 
-# Set admins who are in charge of the claim
-- endpint: `api/claim/assign`
+# Assign admins who are in charge of the claim
+- endpoint: `api/claim/assign`
 - method: `PUT`
+
+**response body sample**
+```json
+{
+    "message": "Claim's assigned admin changed successfully!",
+    "inChargeAdmins": [
+        "64138b205ba0824a20bb5cf3"
+    ]
+}
+```
 
 # Label
 ## Create label
-- endpint: `api/claim/label/create`
+- endpoint: `api/claim/label/create`
 - method: `POST`
 ## Update label
-- endpint: `api/claim/label/update`
+- endpoint: `api/claim/label/update`
 - method: `PUT`
 ## Delete label
-- endpint: `api/claim/label/delete`
+- endpoint: `api/claim/label/delete`
 - method: `DELTE`
 
 
 # Message
 ## Create message
-- endpint: `api/claim/message/create`
+- endpoint: `api/claim/message/create`
 - method: `POST`
 
 ## Update message
-- endpint: `api/claim/message/update`
+- endpoint: `api/claim/message/update`
 - method: `PUT`
 
