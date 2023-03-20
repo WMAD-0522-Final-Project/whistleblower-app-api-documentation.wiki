@@ -1,3 +1,8 @@
+**note**
+
+`Authorization header` is necessary for this endpoint
+
+
 # Get claim list
 - endpoint: `api/claim/list?status=`
 - method: `GET`
