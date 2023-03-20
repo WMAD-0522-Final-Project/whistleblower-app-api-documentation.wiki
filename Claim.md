@@ -28,8 +28,14 @@
 
 # Label
 ## Create label
+- endpint: `api/claim/label/create`
+- method: `POST`
 ## Update label
+- endpint: `api/claim/label/update`
+- method: `PUT`
 ## Delete label
+- endpint: `api/claim/label/delete`
+- method: `DELTE`
 
 
 # Message
