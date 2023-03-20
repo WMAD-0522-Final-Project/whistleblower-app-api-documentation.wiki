@@ -10,28 +10,34 @@
   - archived
 
 # Get claim detail
-- endpint: `api/claim/detail`
+- endpint: `api/claim/:claimId/detail`
 - method: `GET`
+
 # Create claim
 - endpint: `api/claim/create`
 - method: `POST`
+
 # Change claim status
 - endpint: `api/claim/:claimId/changeStatus`
 - method: `PUT`
-
-
 
 
 # Set admins who are in charge of the claim
 - endpint: `api/claim/assign`
 - method: `PUT`
 
+# Label
+## Create label
+## Update label
+## Delete label
 
-# Create message
+
+# Message
+## Create message
 - endpint: `api/claim/message/create`
 - method: `POST`
 
-# Update message
+## Update message
 - endpint: `api/claim/message/update`
 - method: `PUT`
 
