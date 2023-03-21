@@ -46,6 +46,28 @@
 - endpoint: `api/claim/:claimId/detail`
 - method: `GET`
 
+**response body sample**
+```json
+{
+    "message": "Claim status updated successfully!",
+    "claim": {
+        "_id": "6418de2add65bb4f36042505",
+        "title": "test claim1",
+        "body": "body1",
+        "status": "inProcess",
+        "categories": [],
+        "hasNewComment": false,
+        "labels": [{"name": "label1","color": "color1"}],
+        "createdAt": 1679351338004,
+        "updatedAt": 1679353388850,
+        "__v": 1,
+        "inChargeAdmins": [
+            "64138b205ba0824a20bb5cf3"
+        ]
+    }
+}
+```
+
 # Create claim
 - endpoint: `api/claim/create`
 - method: `POST`
@@ -85,6 +107,34 @@
 # Change claim status
 - endpoint: `api/claim/:claimId/changeStatus`
 - method: `PUT`
+
+**request body sample**
+```json
+{
+    "status": "inProcess"
+}
+```
+
+**response body sample**
+```json
+{
+    "message": "Claim status updated successfully!",
+    "claim": {
+        "_id": "6418de2add65bb4f36042505",
+        "title": "test claim1",
+        "body": "body1",
+        "status": "inProcess",
+        "categories": [],
+        "hasNewComment": false,
+        "labels": [],
+        "createdAt": 1679351338004,
+        "updatedAt": 1679353388850,
+        "__v": 1,
+        "inChargeAdmins": [
+            "64138b205ba0824a20bb5cf3"
+        ]
+    }
+```
 
 
 # Assign admins who are in charge of the claim
