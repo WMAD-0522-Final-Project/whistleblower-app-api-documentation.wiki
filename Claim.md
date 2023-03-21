@@ -49,22 +49,32 @@
 **response body sample**
 ```json
 {
-    "message": "Claim status updated successfully!",
-    "claim": {
-        "_id": "6418de2add65bb4f36042505",
-        "title": "test claim1",
-        "body": "body1",
-        "status": "inProcess",
-        "categories": [],
-        "hasNewComment": false,
-        "labels": [{"name": "label1","color": "color1"}],
-        "createdAt": 1679351338004,
-        "updatedAt": 1679353388850,
-        "__v": 1,
-        "inChargeAdmins": [
-            "64138b205ba0824a20bb5cf3"
-        ]
-    }
+    "claim": [
+        {
+            "_id": "6418de2add65bb4f36042505",
+            "title": "test claim1",
+            "body": "body1",
+            "status": "inProcess",
+            "categories": [],
+            "hasNewComment": false,
+            "labels": [{"name": "label1","color":"color1"}],
+            "createdAt": 1679351338004,
+            "updatedAt": 1679357313674,
+            "__v": 2,
+            "inChargeAdmins": [
+                {
+                    "_id": "64138b205ba0824a20bb5cf3",
+                    "firstName": "Yuya",
+                    "lastName": "Satake"
+                },
+                {
+                    "_id": "6418f56c6315d48db0698d68",
+                    "firstName": "Test",
+                    "lastName": "User2"
+                }
+            ]
+        }
+    ]
 }
 ```
 
