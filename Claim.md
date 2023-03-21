@@ -15,8 +15,30 @@
   - archived
 
 **response body sample**
-```json
 
+```json
+{
+    "claims": [
+        {
+            "_id": "6418de2add65bb4f36042505",
+            "title": "test claim1",
+            "createdAt": 1679351338004,
+            "inChargeAdmins": [
+                {
+                    "_id": "64138b205ba0824a20bb5cf3",
+                    "firstName": "Yuya",
+                    "lastName": "Satake"
+                    "profileImg": "http://~"
+                },
+                {
+                    "_id": "6418f56c6315d48db0698d68",
+                    "firstName": "Test",
+                    "lastName": "User2"
+                }
+            ]
+        }
+    ]
+}
 
 ```
 
