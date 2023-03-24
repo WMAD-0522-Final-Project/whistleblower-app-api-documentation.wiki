@@ -2,12 +2,15 @@
 - endpoint: `/api/company/create`
 - method: `POST`
 
+**note**
+- `name`,`themeColors` fields are required.
+
 **request body sample**
-```js
+```json
 {
-    "name": "Test Company", // required
+    "name": "Test Company", 
     "logoImg": "https://logoimg",
-    "themeColors": {     //required
+    "themeColors": {   
         "primary": "primary",
         "secondary": "secondary",
         "tertiary": "tertiary"
