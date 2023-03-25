@@ -8,8 +8,8 @@
 - method: `GET`
 
 **note**
-- provide claim status you want to get as query string as follows
-  - unHandled (default. can omit)
+- provide claim status you want to get as query string as follows(if omit, get back all claim)
+  - unHandled 
   - inProcess
   - done
   - archived
@@ -148,7 +148,7 @@
 
 
 # Assign admins who are in charge of the claim
-- endpoint: `api/claim/assign`
+- endpoint: `api/claim/:claimId/assign`
 - method: `PUT`
 
 **response body sample**
@@ -162,23 +162,208 @@
 ```
 
 # Label
+## Get label
+- endpoint: `api/claim/label/list`
+- method: `GET`
+
+**response body sample**
+```json
+{
+    "labels": [
+        {
+            "_id": "641def92d0f336b5dbaa4b01",
+            "name": "label1",
+            "companyId": "641deedb79eda92774f093c6",
+            "__v": 0
+        },
+        {
+            "_id": "641dfc265c9c324f6e04a980",
+            "name": "label2",
+            "companyId": "641deedb79eda92774f093c6",
+            "__v": 0
+        },
+        {
+            "_id": "641dfc2a5c9c324f6e04a983",
+            "name": "label3",
+            "companyId": "641deedb79eda92774f093c6",
+            "__v": 0
+        }
+    ]
+}
+```
+
+## Find label
+- endpoint: `api/claim/label/find?keyword=`
+- method: `GET`
+
+**note**
+- provide keyword as query params
+
+**response body sample**
+```json
+{
+    "labels": [
+        {
+            "_id": "641def92d0f336b5dbaa4b01",
+            "name": "label1",
+            "companyId": "641deedb79eda92774f093c6",
+            "__v": 0
+        }
+    ]
+}
+```
+
 ## Create label
 - endpoint: `api/claim/label/create`
 - method: `POST`
+
+**request body sample**
+```json
+{
+    "name": "label3"
+}
+```
+
 ## Update label
-- endpoint: `api/claim/label/update`
+- endpoint: `api/claim/label/:labelId/update`
 - method: `PUT`
+
+**request body sample **
+```json
+{
+    "name": "updated-label"
+}
+```
+
+
 ## Delete label
-- endpoint: `api/claim/label/delete`
+- endpoint: `api/claim/label/:labelId/delete`
 - method: `DELTE`
 
 
-# Message
-## Create message
-- endpoint: `api/claim/message/create`
+# Category
+## Get categories
+- endpoint: `api/claim/category/list`
+- method: `GET`
+
+**response body sample**
+```json
+{
+    "categories": [
+        {
+            "_id": "641dfc165c9c324f6e04a977",
+            "name": "category1",
+            "__v": 0
+        },
+        {
+            "_id": "641dfc1c5c9c324f6e04a97a",
+            "name": "category2",
+            "__v": 0
+        },
+        {
+            "_id": "641dfc1f5c9c324f6e04a97d",
+            "name": "category3",
+            "__v": 0
+        }
+    ]
+}
+```
+
+
+## Create category
+- endpoint: `api/claim/category/list`
 - method: `POST`
 
-## Update message
-- endpoint: `api/claim/message/update`
+**request body sample**
+```json
+{
+    "name": "category1"
+    
+}
+```
+
+## Update category
+- endpoint: `api/claim/category/:categoryId/update`
 - method: `PUT`
+
+**request body sample**
+```json
+{
+    "name": "category-updated"
+}
+```
+
+## Delete category
+- endpoint: `api/claim/category/:categoryId/delete`
+- method: `DELETE`
+
+# Message
+## Get messages
+- endpoint: `api/claim/:claimId/message/list`
+- method: `GET`
+
+**response body sample**
+```json
+{
+    "messages": [
+        {
+            "_id": "641e09a308bbb151b6608f62",
+            "claimId": "641dfe1d5c9c324f6e04a98d",
+            "message": "this is sample message",
+            "createdAt": 1679690147038,
+            "updatedAt": 1679690147039,
+            "__v": 0,
+            "user": [
+                {
+                    "_id": "641def75d0f336b5dbaa4afd",
+                    "firstName": "Test",
+                    "lastName": "User"
+                    "profileImg": "https://~" 
+                }
+            ]
+        },
+        {
+            "_id": "641e09f308bbb151b6608f67",
+            "claimId": "641dfe1d5c9c324f6e04a98d",
+            "message": "this is sample message2",
+            "createdAt": 1679690227014,
+            "updatedAt": 1679690227014,
+            "__v": 0,
+            "user": [
+                {
+                    "_id": "641def75d0f336b5dbaa4afd",
+                    "firstName": "Test",
+                    "lastName": "User",
+                    "profileImg": "https://~" 
+                }
+            ]
+        }
+    ]
+}
+```
+
+## Create message
+- endpoint: `api/claim/:claimId/message/create`
+- method: `POST`
+
+**request body sample**
+```json
+{
+    "message": "this is sample message2"
+}
+```
+
+## Change message read status (new message flag)
+- endpoint: `api/claim/:claimId/message/changeReadStatus`
+- method: `PUT` 
+
+**request body sample**
+```json
+{
+    "hasNewComment": true
+}
+```
+
+
+
 
