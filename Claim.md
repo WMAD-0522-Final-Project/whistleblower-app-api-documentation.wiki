@@ -49,13 +49,13 @@
 **response body sample**
 ```json
 {
-    "claim": [
+    "claim": 
         {
             "_id": "6418de2add65bb4f36042505",
             "title": "test claim1",
             "body": "body1",
             "status": "inProcess",
-            "categories": [],
+            "categories": [{"name": "category1"}],
             "hasNewComment": false,
             "labels": [{"name": "label1","color":"color1"}],
             "createdAt": 1679351338004,
@@ -74,7 +74,7 @@
                 }
             ]
         }
-    ]
+    
 }
 ```
 
