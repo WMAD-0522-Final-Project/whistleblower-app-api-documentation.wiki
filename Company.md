@@ -45,7 +45,7 @@
 ```
 
 # Update company info
-- endpoint: `/api/company/info`
+- endpoint: `/api/company/info/update`
 - method: `PUT`
 
 **request body sample**\
@@ -62,7 +62,7 @@ Send information only you want to change
 
 
 # Update company logo
-- endpoint: `/api/company/info`
+- endpoint: `/api/company/logo/update`
 - method: `PUT`
 
 **request body**
