@@ -3,6 +3,7 @@
 - method: `POST`
 
 **request body sample**
+
 # Get user info
 - endpoint: `/api/user/:userId/info`
 - method: `GET`
@@ -63,12 +64,25 @@ key: `userProfileImg`
 - method: `PUT`
 
 **request body sample**
+```json
+{
+    "role": "general"
+
+}
+```
 
 # Update user permission
 - endpoint: `/api/user/:userId/permission/update`
 - method: `PUT`
 
 **request body sample**
+
+```json
+{
+    "permissions": ["systemAdministrator"]
+
+}
+```
 
 # Delete user
 - endpoint: `/api/user/:userId/delete`
