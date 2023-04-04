@@ -1,10 +1,16 @@
 add followings to database manually
-# Role
+
+# whenever init database
+## Role
 - general
 - admin
 
-# Permission
+## Permission
 - systemAdministrator
 - caseManagement
 - reportViewer
 - userManagement
+
+# whenever new company decide to use this app
+# company
+# department
