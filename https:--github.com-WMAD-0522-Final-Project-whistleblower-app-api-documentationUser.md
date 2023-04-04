@@ -1,6 +1,8 @@
 # Create new user
 - endpoint: `/api/user/create`
 - method: `POST`
+
+**request body sample**
 # Get user info
 - endpoint: `/api/user/:userId/info`
 - method: `GET`
@@ -37,18 +39,37 @@
 # Update user info
 - endpoint: `/api/user/:userId/info/update`
 - method: `PUT`
+
+**request body sample**
+
 # Update user password
 - endpoint: `/api/user/:userId/password/update`
 - method: `PUT`
+
+**request body sample**
+
 # Update user profile image
 - endpoint: `/api/user/:userId/profileImg/update`
 - method: `PUT`
+
+**request body**
+
+Send file using FormData
+
+key: `userProfileImg`
+
 # Update user role
 - endpoint: `/api/user/:userId/role/update`
 - method: `PUT`
+
+**request body sample**
+
 # Update user permission
 - endpoint: `/api/user/:userId/permission/update`
 - method: `PUT`
+
+**request body sample**
+
 # Delete user
 - endpoint: `/api/user/:userId/delete`
 - method: `DELETE`
