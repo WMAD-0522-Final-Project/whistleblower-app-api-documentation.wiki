@@ -30,17 +30,30 @@
 **response body sample**
 ```json
 {
-    "company": {
-        "themeColors": {
-            "primary": "primary",
-            "secondary": "secondary",
-            "tertiary": "tertiary"
-        },
-        "_id": "641deedb79eda92774f093c6",
-        "name": "Test Company",
-        "logoImg": "http://res.cloudinary.com/ditucvfmr/image/upload/v1680113257/whistleblower/company/641deedb79eda92774f093c6.png",
-        "__v": 0
-    }
+    "company": 
+        {
+            "_id": "641deedb79eda92774f093c6",
+            "name": "updated name",
+            "logoImg": "http://res.cloudinary.com/ditucvfmr/image/upload/v1680113257/whistleblower/company/641deedb79eda92774f093c6.png",
+            "themeColors": {
+                "primary": "primary",
+                "secondary": "updated secondary color",
+                "tertiary": "tertiary"
+            },
+            "__v": 0,
+            "departments": [
+                {
+                    "_id": "642deea549cc00dadcf2af63",
+                    "name": "department2"
+                },
+                {
+                    "_id": "642df1a7dfcc84e1ea98c865",
+                    "name": "department1",
+                    "__v": 0
+                }
+            ]
+        }
+    
 }
 ```
 
