@@ -91,7 +91,7 @@ key: `userProfileImg`
 
 ```json
 {
-    "permissions": ["systemAdministrator"]
+    "permissions": ["systemAdministrator", "caseManagement"]
 
 }
 ```
