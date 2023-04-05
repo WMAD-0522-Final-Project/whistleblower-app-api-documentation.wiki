@@ -50,7 +50,9 @@
     "email": "updatedUser@gmail.com",
     "firstName": "updatedFirstName",
     "lastName": "updatedLastName",
-    "departmentId": "642deea549cc00dadcf2af63" 
+    "departmentId": "642deea549cc00dadcf2af63",
+    "permissions": ["systemAdministrator","caseManagement"],
+    "role": "admin"
    
 }
 ```
@@ -70,31 +72,6 @@
 Send file using FormData
 
 key: `userProfileImg`
-
-# Update user role
-- endpoint: `/api/user/:userId/role/update`
-- method: `PUT`
-
-**request body sample**
-```json
-{
-    "role": "general"
-
-}
-```
-
-# Update user permission
-- endpoint: `/api/user/:userId/permission/update`
-- method: `PUT`
-
-**request body sample**
-
-```json
-{
-    "permissions": ["systemAdministrator", "caseManagement"]
-
-}
-```
 
 # Delete user
 - endpoint: `/api/user/:userId/delete`
