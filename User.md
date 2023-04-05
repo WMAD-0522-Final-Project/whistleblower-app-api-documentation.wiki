@@ -2,7 +2,21 @@
 - endpoint: `/api/user/create`
 - method: `POST`
 
+**note**
+- provide permission when user's role is `admin`
+
 **request body sample**
+```json
+{   
+    "email": "newAdminUser@gmail.com",
+    "password": "Hvfbgn@!vfbfhjyy3545",
+    "firstName": "Test",
+    "lastName": "NewAdminUser",
+    "role": "admin",
+    "permissions":["systemAdministrator"]
+   
+}
+```
 
 # Get user info
 - endpoint: `/api/user/:userId/info`
@@ -24,7 +38,7 @@
             "role":
                 {
                     "_id": "642b66d9f41bac27cd721cb5",
-                    "name": "general"
+                    "name": "admin"
                 }
            ,
             "permissions": [
@@ -62,6 +76,11 @@
 - method: `PUT`
 
 **request body sample**
+```json
+{
+   "password": "fgdffght#fbfDFG78"
+}
+```
 
 # Update user profile image
 - endpoint: `/api/user/:userId/profileImg/update`
