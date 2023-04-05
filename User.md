@@ -41,7 +41,19 @@
 - endpoint: `/api/user/:userId/info/update`
 - method: `PUT`
 
+**note**
+- send data which only you want to change 
+
 **request body sample**
+```json
+{
+    "email": "updatedUser@gmail.com",
+    "firstName": "updatedFirstName",
+    "lastName": "updatedLastName",
+    "departmentId": "642deea549cc00dadcf2af63" 
+   
+}
+```
 
 # Update user password
 - endpoint: `/api/user/:userId/password/update`
