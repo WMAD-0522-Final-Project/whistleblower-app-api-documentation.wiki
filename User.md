@@ -27,24 +27,30 @@
 {
     "user": 
         {
-            "_id": "642b8b42690f55c9e51ed8c4",
+            "_id": "642e1205427307a582c9a2a0",
             "companyId": "641deedb79eda92774f093c6",
-            "email": "newUser@gmail.com",
+            "email": "newAdminUser2@gmail.com",
+            "password": "$2a$10$ct2GvBvzNwWMkxPxpShAs.fNTjGNRWWSkHwZmVMOwZDy7FYAt7NSi",
             "firstName": "Test",
-            "lastName": "NewUser",
-            "createdAt": 1680575298099,
-            "updatedAt": 1680575753258,
-            "__v": 1,
-            "role":
-                {
-                    "_id": "642b66d9f41bac27cd721cb5",
-                    "name": "admin"
-                }
-           ,
+            "lastName": "NewAdminUser",
             "permissions": [
                 {
                     "_id": "642b7145f41bac27cd721cba",
                     "name": "systemAdministrator"
+                }
+            ],
+            "createdAt": 1680740869979,
+            "updatedAt": 1680740869983,
+            "__v": 0,
+            "role": {
+                "_id": "642b66d9f41bac27cd721cb6",
+                "name": "admin"
+            },
+            "department": [
+                {
+                    "_id": "642df1a7dfcc84e1ea98c865",
+                    "name": "department1",
+                    "__v": 0
                 }
             ]
         }
