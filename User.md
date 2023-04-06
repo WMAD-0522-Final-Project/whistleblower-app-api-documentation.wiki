@@ -13,8 +13,8 @@
     "firstName": "Test",
     "lastName": "NewAdminUser",
     "role": "admin",
-    "permissions":["systemAdministrator"]
-   
+    "permissions":["systemAdministrator"],
+    "departmentId": "642df1a7dfcc84e1ea98c865"
 }
 ```
 
@@ -46,13 +46,13 @@
                 "_id": "642b66d9f41bac27cd721cb6",
                 "name": "admin"
             },
-            "department": [
+            "department": 
                 {
                     "_id": "642df1a7dfcc84e1ea98c865",
                     "name": "department1",
                     "__v": 0
                 }
-            ]
+            
         }
     
 }
