@@ -82,3 +82,21 @@ Send information only you want to change
 
 Send file using FormData
 - key: `companyLogo`
+
+# Add department
+- endpoint: `/api/company/department/create`
+- method: `POST`
+
+**request body sample**
+```json
+{
+   "name": "newDepartment" 
+}
+```
+
+
+# Delete department
+- endpoint: `/api/company/department/delete`
+- method: `DELETE`
+
+
