@@ -14,6 +14,8 @@
   - done
   - archived
 
+- inChargeAdmin's profile img is not included in response if inChargeAdmin does not have profileImg
+
 **response body sample**
 
 ```json
@@ -46,6 +48,9 @@
 - endpoint: `api/claim/:claimId/detail`
 - method: `GET`
 
+**note**
+- inChargeAdmin's profile img is not included in response if inChargeAdmin does not have profileImg
+
 **response body sample**
 ```json
 {
@@ -65,12 +70,14 @@
                 {
                     "_id": "64138b205ba0824a20bb5cf3",
                     "firstName": "Yuya",
-                    "lastName": "Satake"
+                    "lastName": "Satake",
+                    "profileImg": "http://~"
                 },
                 {
                     "_id": "6418f56c6315d48db0698d68",
                     "firstName": "Test",
-                    "lastName": "User2"
+                    "lastName": "User2",
+                    "profileImg": "http://~"
                 }
             ]
         }
