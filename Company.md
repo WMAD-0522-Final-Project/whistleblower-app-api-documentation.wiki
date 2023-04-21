@@ -99,4 +99,11 @@ Send file using FormData
 - endpoint: `/api/company/department/delete`
 - method: `DELETE`
 
+**request body sample**
+```json
+{
+    "name": "department"
+}
+```
+
 
