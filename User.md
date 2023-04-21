@@ -17,6 +17,65 @@
     "departmentId": "642df1a7dfcc84e1ea98c865"
 }
 ```
+# Get user list
+- endpoint: `/api/user/list?role=`
+- `GET`
+
+**note**
+- provide `role` as query parameters. options are as follows
+  - general
+  - admin
+
+**response body sample**
+```json
+{
+    "users": [
+        {
+            "_id": "641def75d0f336b5dbaa4afd",
+            "email": "updatedUser@gmail.com",
+            "firstName": "updatedFirstName",
+            "lastName": "updatedLastName",
+            "__v": 3,
+            "profileImg": "http://res.cloudinary.com/ditucvfmr/image/upload/v1680570859/whistleblower/user/641def75d0f336b5dbaa4afd.png",
+            "departmentId": "642deea549cc00dadcf2af63",
+            "permissions": [
+                {
+                    "_id": "642b7145f41bac27cd721cba",
+                    "name": "systemManagement"
+                },
+                {
+                    "_id": "642b7145f41bac27cd721cbb",
+                    "name": "caseManagement"
+                }
+            ],
+            "department": {
+                "_id": "642deea549cc00dadcf2af63",
+                "name": "department2"
+            }
+        },
+        {
+            "_id": "642e1205427307a582c9a2a0",
+            "email": "newAdminUser2@gmail.com",
+            "firstName": "Test",
+            "lastName": "NewAdminUser",
+            "departmentId": "642df1a7dfcc84e1ea98c865",
+            "__v": 0,
+            "permissions": [
+                {
+                    "_id": "642b7145f41bac27cd721cba",
+                    "name": "systemManagement"
+                }
+            ],
+            "department": {
+                "_id": "642df1a7dfcc84e1ea98c865",
+                "name": "department1",
+                "__v": 0
+            }
+        }
+    ]
+}
+```
+
 
 # Get user info
 - endpoint: `/api/user/:userId/info`
