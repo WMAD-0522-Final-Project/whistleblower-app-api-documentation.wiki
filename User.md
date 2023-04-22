@@ -116,6 +116,31 @@
     
 }
 ```
+# Get user who contacted to admin
+- endpoint: `/api/user/contacted/list`
+- method: `GET`
+
+**response body sample**
+```json
+{
+    "users": [
+        {
+            "_id": "642e08ab3ad6faac8b8a210d",
+            "email": "sata.yu.7878@gmail.com",
+            "firstName": "Test",
+            "lastName": "NewAdminUser"
+        },
+        {
+            "_id": "642e08ab3ad6faac8b8fghgf",
+            "email": "sata.yu.78782@gmail.com",
+            "firstName": "Test2",
+            "lastName": "NewAdminUser2"
+        }
+    ]
+}
+```
+
+
 # Update user info
 - endpoint: `/api/user/:userId/info/update`
 - method: `PUT`
