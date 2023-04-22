@@ -117,8 +117,15 @@
 }
 ```
 # Get user who contacted to admin
-- endpoint: `/api/user/contacted/list`
+- endpoint: `/api/user/contacted/list?page=`
 - method: `GET`
+
+**note**
+- provide `page` number you want to get as query params. Rules are as follows.
+  - index of pages start 0
+  - if omitted, returns fist page
+  - each page contains `15` users(could be change)
+
 
 **response body sample**
 ```json
