@@ -168,6 +168,17 @@
 }
 ```
 
+# Change label for claim
+- endpoint: `/api/claim/:claimId/changeLabel`
+- method: `PUT`
+
+**request body sample**
+```json
+{
+    "labels": ["641dfc265c9c324f6e04a980"]
+}
+```
+
 # Label
 ## Get label
 - endpoint: `api/claim/label/list`
