@@ -94,8 +94,7 @@
 {
     "title": "test claim1", // required
     "body": "body1", //required
-    "labels": [],
-    "categories": []
+    "category": []
 
 }
 ```
