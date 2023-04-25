@@ -10,7 +10,7 @@
 **note**
 - provide claim status you want to get as query string as follows(if omit, get back all claim)
   - unHandled 
-  - inProcess
+  - inProgress
   - done
   - archived
 
