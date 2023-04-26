@@ -38,6 +38,13 @@
                     "lastName": "User2"
                 }
             ]
+         "labels": [
+               {
+                     "name": "label5",
+                     "color": "color",
+                     "_id": "6449725e24a51cd7e66ce161",
+               }
+           ]
         }
     ]
 }
