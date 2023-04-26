@@ -189,7 +189,7 @@
 ```
 
 # Update user profile image
-- endpoint: `/api/user/:userId/profileImg/update`
+- endpoint: `/api/user/:userId/info/profileImg/update`
 - method: `PUT`
 
 **note**
