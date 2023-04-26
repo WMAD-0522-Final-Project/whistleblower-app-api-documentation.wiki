@@ -4,6 +4,8 @@
 
 **note**
 - provide permission when user's role is `admin`
+**note**
+- `userManagement` permission is needed to access this api
 
 **request body sample**
 ```json
@@ -154,6 +156,7 @@
 
 **note**
 - send data which only you want to change 
+- `userManagement` permission is needed to access this api
 
 **request body sample**
 ```json
@@ -172,6 +175,9 @@
 - endpoint: `/api/user/:userId/password/update`
 - method: `PUT`
 
+**note**
+- `userManagement` permission is needed to access this api
+
 **request body sample**
 ```json
 {
@@ -183,6 +189,9 @@
 - endpoint: `/api/user/:userId/profileImg/update`
 - method: `PUT`
 
+**note**
+- `userManagement` permission is needed to access this api
+
 **request body**
 
 Send file using FormData
@@ -192,3 +201,6 @@ key: `userProfileImg`
 # Delete user
 - endpoint: `/api/user/:userId/delete`
 - method: `DELETE`
+
+**note**
+- `userManagement` permission is needed to access this api
