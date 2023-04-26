@@ -57,6 +57,7 @@
 
 **note**
 - inChargeAdmin's profile img is not included in response if inChargeAdmin does not have profileImg
+- `reportViewing` permission is needed to access this api
 
 **response body sample**
 ```json
@@ -131,6 +132,9 @@
 - endpoint: `api/claim/:claimId/changeStatus`
 - method: `PUT`
 
+**note**
+- `caseManagement` permission is needed to access this api
+
 **request body sample**
 ```json
 {
@@ -164,6 +168,9 @@
 - endpoint: `api/claim/:claimId/assign`
 - method: `PUT`
 
+**note**
+- `caseManagement` permission is needed to access this api
+
 **response body sample**
 ```json
 {
@@ -177,6 +184,9 @@
 # Change label for claim
 - endpoint: `/api/claim/:claimId/changeLabel`
 - method: `PUT`
+
+**note**
+- `caseManagement` permission is needed to access this api
 
 **request body sample**
 ```json
@@ -241,6 +251,9 @@
 - endpoint: `api/claim/label/create`
 - method: `POST`
 
+**note**
+- `caseManagement` permission is needed to access this api
+
 **request body sample**
 ```json
 {
@@ -251,6 +264,9 @@
 ## Update label
 - endpoint: `api/claim/label/:labelId/update`
 - method: `PUT`
+
+**note**
+- `caseManagement` permission is needed to access this api
 
 **request body sample **
 ```json
@@ -263,6 +279,9 @@
 ## Delete label
 - endpoint: `api/claim/label/:labelId/delete`
 - method: `DELTE`
+
+**note**
+- `caseManagement` permission is needed to access this api
 
 
 # Category
@@ -298,6 +317,9 @@
 - endpoint: `api/claim/category/list`
 - method: `POST`
 
+**note**
+- `caseManagement` permission is needed to access this api
+
 **request body sample**
 ```json
 {
@@ -310,6 +332,9 @@
 - endpoint: `api/claim/category/:categoryId/update`
 - method: `PUT`
 
+**note**
+- `caseManagement` permission is needed to access this api
+
 **request body sample**
 ```json
 {
@@ -320,6 +345,9 @@
 ## Delete category
 - endpoint: `api/claim/category/:categoryId/delete`
 - method: `DELETE`
+
+**note**
+- `caseManagement` permission is needed to access this api
 
 # Message
 ## Get messages
