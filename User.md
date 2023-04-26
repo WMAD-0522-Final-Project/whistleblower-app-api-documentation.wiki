@@ -1,3 +1,6 @@
+**note**
+- authorization header is required for this endpoints
+
 # Create new user
 - endpoint: `/api/user/create`
 - method: `POST`
