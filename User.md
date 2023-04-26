@@ -6,8 +6,14 @@
 - method: `POST`
 
 **note**
+- password must have at least
+  -  8 character
+  -  1 special character
+  -  1 upper case character
+  -  1 number
+  
+
 - provide permission when user's role is `admin`
-**note**
 - `userManagement` permission is needed to access this api
 
 **request body sample**
@@ -179,6 +185,12 @@
 - method: `PUT`
 
 **note**
+- password must have at least
+  -  8 character
+  -  1 special character
+  -  1 upper case character
+  -  1 number
+  
 - `userManagement` permission is needed to access this api
 
 **request body sample**
