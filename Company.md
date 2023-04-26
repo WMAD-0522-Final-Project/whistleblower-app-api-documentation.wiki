@@ -61,6 +61,9 @@
 - endpoint: `/api/company/info/update`
 - method: `PUT`
 
+**note**
+- `systemManagement` permission is needed to access this api
+
 **request body sample**\
 Send information only you want to change
 ```json
@@ -78,6 +81,9 @@ Send information only you want to change
 - endpoint: `/api/company/logo/update`
 - method: `PUT`
 
+**note**
+- `systemManagement` permission is needed to access this api
+
 **request body**
 
 Send file using FormData
@@ -86,6 +92,9 @@ Send file using FormData
 # Add department
 - endpoint: `/api/company/department/create`
 - method: `POST`
+
+**note**
+- `systemManagement` permission is needed to access this api
 
 **request body sample**
 ```json
@@ -98,6 +107,9 @@ Send file using FormData
 # Delete department
 - endpoint: `/api/company/department/delete`
 - method: `DELETE`
+
+**note**
+- `systemManagement` permission is needed to access this api
 
 **request body sample**
 ```json
