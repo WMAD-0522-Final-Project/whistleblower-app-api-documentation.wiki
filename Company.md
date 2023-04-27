@@ -103,6 +103,35 @@ Send file using FormData
 }
 ```
 
+# Update department
+- endpoint: `/api/company/department/update`
+- method: `PUT`
+
+**note**
+- `systemManagement` permission is needed to access this api
+
+**request body sample**
+```json
+{
+   "departments": [
+         {
+             "name": "department1"
+         },
+         {
+             "name": "department2"
+         },
+         {
+             "name": "department3"
+         },
+         {
+             "name": "department4"
+         }
+    
+ 
+    ]
+}
+```
+
 
 # Delete department
 - endpoint: `/api/company/department/delete`
